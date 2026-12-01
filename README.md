@@ -1,5 +1,7 @@
 # Monte Carlo Option Pricer
 
+> **Validated result:** Monte Carlo call **10.4565** vs Black-Scholes **10.4506** (+0.0060, 0.40 standard errors) — the simulation reproduces the closed-form price, including Greeks and implied volatility. 49 tests, all passing.
+
 A European option pricer built from scratch in Python (NumPy + SciPy for the
 normal CDF only — no pricing library). It prices with Monte Carlo simulation
 and validates every result against the closed-form Black-Scholes solution,
@@ -265,3 +267,10 @@ Balance Risk Specialist at Bancomext.
 ## License
 
 MIT. See `LICENSE`.
+
+
+---
+
+## Contact
+
+Hiring, or need credit-risk help? I do credit-risk diagnostics and Power BI dashboards for lenders: wembleibarra@gmail.com · [LinkedIn](https://www.linkedin.com/in/wembley-ibarra) · [github.com/Wembley003](https://github.com/Wembley003)
